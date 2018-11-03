@@ -1,3 +1,25 @@
+# `ArrayList<E>`
+
+_O(1) to add elements bc amortized time_
+
+**`add(E e)`** - boolean - Appends the specified element to the end of this list.
+
+**`clear()`** - `void` -  Removes all of the elements from this list.
+
+**`get(int index)`** - E - Returns the element at the specified position in this list.
+
+**`indexOf(Object o)`** - int - Returns the index of the first occurrence of the specified element in this list, or -1 if this list does not contain the element.
+
+**`remove(int index)`** - E - Removes the element at the specified position in this list.
+
+**`remove(Object o)`** - `E` - Removes the first occurrence of the specified element from this list, if it is present.
+
+**`set(int index, E element)`** - `boolean` - Replaces the element at the specified position in this list with the specified element.
+
+**`size()`** - int - Returns the number of elements in this list.
+
+**`toArray()`** - `Object[] - Returns an array containing all of the elements in this list in proper sequence (from first to last element).
+
 # Arrays
 **`sort(int[] a)`** - `static void` -  _O(nlogn)_ Sorts the specified array into ascending numerical order  `Arrays.sort(data);`
 
