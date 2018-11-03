@@ -11,7 +11,7 @@
 
 **`toString(int[] a)`** - `static String` - returns a string representation of array contents 
 
-# HashMap
+# `HashMap<K,V>`
 
 _O(1) performance for the basic operations (get and put)_
 
@@ -41,10 +41,14 @@ _O(1) performance for the basic operations (get and put)_
 
 **`values()`** - `Collection<V>` - Returns a Collection view of the values contained in this map.
 
-# TreeSet
+# `TreeSet<E>`
 _log(n) time cost for the basic operations (add, remove and contains)._
 
 **`add(E e)`** - `boolean` - Adds the specified element to this set if it is not already present (optional operation).
+
+**`remove(Object o)`** - `boolean` - Removes the specified element from this set if it is present.
+
+**`contains(Object o)`** - `boolean` - Returns true if this set contains the specified element.
 
 **`iterator()`** - `Iterator<E>` - Returns an iterator over the elements in this set in ascending order.
 
@@ -58,7 +62,6 @@ _log(n) time cost for the basic operations (add, remove and contains)._
 
 **`lower(E e)`** - `E` - Returns the greatest element in this set strictly less than the given element, or null if there is no such element.
 
-**`contains(Object o)`** - `boolean` - Returns true if this set contains the specified element.
 
 **`pollFirst()`** - `E` - Retrieves and removes the first (lowest) element, or returns null if this set is empty.
 
