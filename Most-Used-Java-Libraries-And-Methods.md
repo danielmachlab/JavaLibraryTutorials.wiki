@@ -37,3 +37,26 @@
 **`size()`** -`int` - Returns the number of key-value mappings in this map.
 
 **`values()`** - `Collection<V>` - Returns a Collection view of the values contained in this map.
+
+# TreeSet
+_log(n) time cost for the basic operations (add, remove and contains)._
+
+**`add(E e)`** - `boolean` - Adds the specified element to this set if it is not already present (optional operation).
+
+**`iterator()`** - `Iterator<E>` - Returns an iterator over the elements in this set in ascending order.
+
+**`descendingIterator()`** - `Iterator<E>` - Returns an iterator over the elements in this set in descending order.
+
+**`ceiling(E e)`** - `E` - Returns the least element in this set greater than or equal to the given element, or null if there is no such element.
+
+**`floor(E e)`** - `E` - Returns the greatest element in this set less than or equal to the given element, or null if there is no such element.
+
+**`higher(E e)`** - `E` - Returns the least element in this set strictly greater than the given element, or null if there is no such element.
+
+**`lower(E e)`** - `E` - Returns the greatest element in this set strictly less than the given element, or null if there is no such element.
+
+**`contains(Object o)`** - `boolean` - Returns true if this set contains the specified element.
+
+**`pollFirst()`** - `E` - Retrieves and removes the first (lowest) element, or returns null if this set is empty.
+
+**`pollLast()`** - `E` - Retrieves and removes the last (highest) element, or returns null if this set is empty.
