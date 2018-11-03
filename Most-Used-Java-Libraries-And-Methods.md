@@ -20,6 +20,19 @@ _O(1) to add elements bc amortized time_
 
 **`toArray()`** - `Object[] - Returns an array containing all of the elements in this list in proper sequence (from first to last element).
 
+# `HashSet<E>`
+_O(1) performance for the basic operations (add, remove, contains and size)_
+
+**`add(E e)`** - `boolean` - Adds the specified element to this set if it is not already present.
+
+**`contains(Object o)`** - `boolean` - Returns true if this set contains the specified element.
+
+**`remove(Object o)`** - `boolean` - Removes the specified element from this set if it is present.
+
+**`size()`** - `int` - Returns the number of elements in this set (its cardinality).
+
+**`iterator()`** - `Iterator<E>` - Returns an iterator over the elements in this set.
+
 # Arrays
 **`sort(int[] a)`** - `static void` -  _O(nlogn)_ Sorts the specified array into ascending numerical order  `Arrays.sort(data);`
 
@@ -88,3 +101,10 @@ _log(n) time cost for the basic operations (add, remove and contains)._
 **`pollFirst()`** - `E` - Retrieves and removes the first (lowest) element, or returns null if this set is empty.
 
 **`pollLast()`** - `E` - Retrieves and removes the last (highest) element, or returns null if this set is empty.
+
+# `Iterator<E>`
+**`hasNext()`** - `boolean` - Returns true if the iteration has more elements.
+
+**`next()`** - `E` - Returns the next element in the iteration.
+
+**`remove()`** - `void` - Removes from the underlying collection the last element returned by this iterator (optional operation).
