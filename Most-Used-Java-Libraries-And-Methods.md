@@ -12,6 +12,9 @@
 **`toString(int[] a)`** - `static String` - returns a string representation of array contents 
 
 # HashMap
+
+_O(1) performance for the basic operations (get and put)_
+
 **`containsKey(Object key)`** - `boolean` - Returns true if this map contains a mapping for the specified key.
 
 **`containsValue(Object value)`** - `boolean` - Returns true if this map maps one or more keys to the specified value
