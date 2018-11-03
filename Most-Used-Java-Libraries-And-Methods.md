@@ -1,12 +1,39 @@
 # Arrays
-**`sort(int[] a)`** - _O(nlogn)_ Sorts the specified array into ascending numerical order  `Arrays.sort(data);`
+**`sort(int[] a)`** - `static void` -  _O(nlogn)_ Sorts the specified array into ascending numerical order  `Arrays.sort(data);`
 
-**`binarySearch(int[] a, int fromIndex, int toIndex, int key)`** - _O(logn)_ returns the index of the element searched for, index<0 if not found. `fromIndex` and `toIndex` are optional `int index = Arrays.binarySearch(data, data.length-5, data.length, 67);`
+**`binarySearch(int[] a, int fromIndex, int toIndex, int key)`** - `static int` -_O(logn)_ returns the index of the element searched for, index<0 if not found. `fromIndex` and `toIndex` are optional 
 
-**`copyOf(int[] original, int newLength)`** - returns new array with length `newLength` - `int[] copy = Arrays.copyOf(data, data.length);`
+**`copyOf(int[] original, int newLength)`** - `int[]` -  returns new array with length `newLength` 
 
-**`copyOfRange(int[] original, int from, int to)`** - returns new array with range `from` (inclusive) until `to` (exclusive) - `int[] copy2 = Arrays.copyOfRange(data, 5, 10);`
+**`copyOfRange(int[] original, int from, int to)`** - `int[]` - returns new array with range `from` (inclusive) until `to` (exclusive) 
 
-**`fill(int[] a, int val)`** - Assigns the specified value to each element of the specified array
+**`fill(int[] a, int val)`** - `static void` -  Assigns the specified value to each element of the specified array
 
-**`toString(int[] a)`** - returns a string representation of array contents `String arrStr = Arrays.toString(data);`
+**`toString(int[] a)`** - `static String` - returns a string representation of array contents 
+
+# HashMap
+**`containsKey(Object key)`** - `boolean` - Returns true if this map contains a mapping for the specified key.
+
+**`containsValue(Object value)`** - `boolean` - Returns true if this map maps one or more keys to the specified value
+
+**`get(Object key)`** - `V` - Returns the value to which the specified key is mapped, or null if this map contains no mapping for the key.
+
+**`isEmpty()`** - `boolean` - Returns true if this map contains no key-value mappings.
+
+**`keySet()`** - `Set<K>` - Returns a Set view of the keys contained in this map.
+
+**`put(K key, V value)`** - `V` - Associates the specified value with the specified key in this map.
+
+**`putIfAbsent(K key, V value)`** - `V` - If the specified key is not already associated with a value (or is mapped to null) associates it with the given value and returns null, else returns the current value.
+
+**`remove(Object key)`** - `V` - Removes the mapping for the specified key from this map if present.
+
+**`remove(Object key, Object value)`** - `boolean` - Removes the entry for the specified key only if it is currently mapped to the specified value.
+
+**`replace(K key, V value)`** - `V` - Replaces the entry for the specified key only if it is currently mapped to some value.
+
+**`replace(K key, V oldValue, V newValue)`** - `boolean` - Replaces the entry for the specified key only if currently mapped to the specified value.
+
+**`size()`** -`int` - Returns the number of key-value mappings in this map.
+
+**`values()`** - `Collection<V>` - Returns a Collection view of the values contained in this map.
