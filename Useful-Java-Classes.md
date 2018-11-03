@@ -2,6 +2,8 @@
 
 _O(1) to add elements bc amortized time_
 
+**`iterator()`** - `Iterator<E>` - Returns an iterator over the elements in this list in proper sequence.
+
 **`add(E e)`** - boolean - Appends the specified element to the end of this list.
 
 **`clear()`** - `void` -  Removes all of the elements from this list.
