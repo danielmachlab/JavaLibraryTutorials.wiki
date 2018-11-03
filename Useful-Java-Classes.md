@@ -33,7 +33,7 @@ _O(1) performance for the basic operations (add, remove, contains and size)_
 
 **`iterator()`** - `Iterator<E>` - Returns an iterator over the elements in this set.
 
-# Arrays
+# `Arrays`
 **`sort(int[] a)`** - `static void` -  _O(nlogn)_ Sorts the specified array into ascending numerical order  `Arrays.sort(data);`
 
 **`binarySearch(int[] a, int fromIndex, int toIndex, int key)`** - `static int` -_O(logn)_ returns the index of the element searched for, index<0 if not found. `fromIndex` and `toIndex` are optional 
@@ -108,3 +108,14 @@ _log(n) time cost for the basic operations (add, remove and contains)._
 **`next()`** - `E` - Returns the next element in the iteration.
 
 **`remove()`** - `void` - Removes from the underlying collection the last element returned by this iterator (optional operation).
+
+# `Stack<E>` 
+_Last in first out_
+
+**`empty()`** - `boolean` - Tests if this stack is empty.
+
+**`peek()`** - `E` - Looks at the object at the top of this stack without removing it from the stack.
+
+**`pop()`** - `E` - Removes the object at the top of this stack and returns that object as the value of this function.
+
+**`push(E item)`** - `E` - Pushes an item onto the top of this stack.
