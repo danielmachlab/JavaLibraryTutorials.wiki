@@ -1,5 +1,7 @@
 # `ArrayList<E>`
 
+[Java Docs](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html#clone--)
+
 _O(1) to add elements bc amortized time_
 
 **`iterator()`** - `Iterator<E>` - Returns an iterator over the elements in this list in proper sequence.
@@ -24,6 +26,8 @@ _O(1) to add elements bc amortized time_
 
 # `String`
 
+[Java Docs](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+
 
 # `StringBuilder`
 
@@ -45,6 +49,9 @@ _O(1) to add elements bc amortized time_
 
 
 # `HashSet<E>`
+
+[Java Docs](https://docs.oracle.com/javase/8/docs/api/java/util/HashSet.html)
+
 _O(1) performance for the basic operations (add, remove, contains and size)_
 
 **`add(E e)`** - `boolean` - Adds the specified element to this set if it is not already present.
@@ -58,6 +65,9 @@ _O(1) performance for the basic operations (add, remove, contains and size)_
 **`iterator()`** - `Iterator<E>` - Returns an iterator over the elements in this set.
 
 # `Arrays`
+
+[Java Docs](https://docs.oracle.com/javase/8/docs/api/java/util/Arrays.html)
+
 **`sort(int[] a)`** - `static void` -  _O(nlogn)_ Sorts the specified array into ascending numerical order  `Arrays.sort(data);`
 
 **`binarySearch(int[] a, int fromIndex, int toIndex, int key)`** - `static int` -_O(logn)_ returns the index of the element searched for, index<0 if not found. `fromIndex` and `toIndex` are optional 
@@ -71,6 +81,8 @@ _O(1) performance for the basic operations (add, remove, contains and size)_
 **`toString(int[] a)`** - `static String` - returns a string representation of array contents 
 
 # `HashMap<K,V>`
+
+[Java Docs](https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html)
 
 _O(1) performance for the basic operations (get and put)_
 
@@ -101,6 +113,9 @@ _O(1) performance for the basic operations (get and put)_
 **`values()`** - `Collection<V>` - Returns a Collection view of the values contained in this map.
 
 # `TreeSet<E>`
+
+[Java Docs](https://docs.oracle.com/javase/8/docs/api/java/util/TreeSet.html)
+
 _log(n) time cost for the basic operations (add, remove and contains)._
 
 **`add(E e)`** - `boolean` - Adds the specified element to this set if it is not already present (optional operation).
@@ -134,6 +149,9 @@ _log(n) time cost for the basic operations (add, remove and contains)._
 **`remove()`** - `void` - Removes from the underlying collection the last element returned by this iterator (optional operation).
 
 # `Stack<E>` 
+
+[Java Docs](https://docs.oracle.com/javase/8/docs/api/java/util/Stack.html)
+
 _Last in first out_
 
 **`empty()`** - `boolean` - Tests if this stack is empty.
