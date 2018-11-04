@@ -28,8 +28,19 @@ _O(1) to add elements bc amortized time_
 
 [Java Docs](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html)
 
+**`charAt(int index)`** - `char` - Returns the char value at the specified index.
+
+**`compareTo(String anotherString)`** - `int` - Compares two strings lexicographically.
+
+**`equals(Object anObject)`** - `boolean` - Compares this string to the specified object.
+
+**`indexOf(String str)`** - `int` - Returns the index within this string of the first occurrence of the specified substring.
+
+**`isEmpty()`** - `boolean` - Returns true if, and only if, length() is 0.
 
 # `StringBuilder`
+
+[Java Docs](https://docs.oracle.com/javase/8/docs/api/java/lang/StringBuilder.html#insert-int-char-)
 
 **`append(Object obj)`** - `StringBuilder` - Appends the string representation of the Object argument.
 
@@ -142,6 +153,9 @@ _log(n) time cost for the basic operations (add, remove and contains)._
 **`pollLast()`** - `E` - Retrieves and removes the last (highest) element, or returns null if this set is empty.
 
 # `Iterator<E>`
+
+[Java Docs](https://docs.oracle.com/javase/8/docs/api/java/util/Iterator.html)
+
 **`hasNext()`** - `boolean` - Returns true if the iteration has more elements.
 
 **`next()`** - `E` - Returns the next element in the iteration.
