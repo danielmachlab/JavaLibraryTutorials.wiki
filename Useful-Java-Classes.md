@@ -22,6 +22,28 @@ _O(1) to add elements bc amortized time_
 
 **`toArray()`** - `Object[] - Returns an array containing all of the elements in this list in proper sequence (from first to last element).
 
+# `String`
+
+
+# `StringBuilder`
+
+**`append(Object obj)`** - `StringBuilder` - Appends the string representation of the Object argument.
+
+**`insert(int offset, anything a)`** - `StringBuilder` - Inserts the string representation of the anything argument into this sequence.
+
+**`length()`** - `int` - Returns the length (character count).
+
+**`reverse()`** - `StringBuilder` - Causes this character sequence to be replaced by the reverse of the sequence.
+
+**`setCharAt(int index, char ch)`** - `void` - The character at the specified index is set to ch.
+
+**`toString()`** - `String` - Returns a string representing the data in this sequence.
+
+**`delete(int start, int end)`** - `StringBuilder` - Removes the characters in a substring of this sequence.
+
+**`deleteCharAt(int index)`** - `StringBuilder` - Removes the char at the specified position in this sequence.
+
+
 # `HashSet<E>`
 _O(1) performance for the basic operations (add, remove, contains and size)_
 
