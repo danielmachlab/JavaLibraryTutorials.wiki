@@ -1,4 +1,14 @@
-Questions to ask interviewer:
+# Technical questions:
+
+1. listen, as clarification questions
+2. do an example
+3. state brute force
+4. optimize
+5. walk through final algorithm
+6. code it
+7. test it
+
+# Questions to ask interviewer:
 
 1. what brought you to Google? What has been the most challenging for you?
 
