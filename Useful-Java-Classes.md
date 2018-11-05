@@ -1,3 +1,29 @@
+Questions to ask interviewer:
+
+1. what brought you to Google? What has been the most challenging for you?
+
+2. what is the environment like working at Google? 
+
+3. what sort of projects do interns get to work on at Google?
+
+4. how do employees decide which projects they work on?
+
+# bigO runtimes
+`O(1)` - constant
+
+`O(logx)` - logarithmic
+
+`O(x)` - linear
+
+`O(xlogx)` - linearithmic
+
+`O(x^2)` - quadratic
+
+`O(2^x)` - exponential
+
+`O(x!) `- factorial
+
+
 # `ArrayList<E>`
 
 [Java Docs](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html#clone--)
